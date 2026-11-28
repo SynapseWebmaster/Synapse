@@ -33,9 +33,9 @@
   --wrap: 1160px;
 }
 
-/* .mod-fundamentals { --mc: var(--violet); }
+.mod-fundamentals { --mc: var(--violet); }
 .mod-tools        { --mc: var(--teal); }
-.mod-ethics       { --mc: var(--amber); } */
+.mod-ethics       { --mc: var(--amber); }
 
 /* 2. Base ------------------------------------------------------------------ */
 *, *::before, *::after { box-sizing: border-box; }
