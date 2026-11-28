@@ -1,8 +1,1 @@
-@import url("https://raw.githubusercontent.com/SynapseWebmaster/Synapse/fef3c963bba97a89fcaa8b6b0c9100c3091f7d8d/css/style.css");
-
-/* Keep module pages available through the learning path, but remove their links from the shared header navigation. */
-.site-nav a[href="fundamentals.html"],
-.site-nav a[href="tools.html"],
-.site-nav a[href="ethics.html"] {
-  display: none;
-}
+@import url("https://cdn.jsdelivr.net/gh/SynapseWebmaster/Synapse@fef3c963bba97a89fcaa8b6b0c9100c3091f7d8d/css/style.css");
